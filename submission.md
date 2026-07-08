@@ -1,4 +1,6 @@
+screenshot: https://drive.google.com/file/d/1beG8nOGWOWKiye7-5pQ6xkT98dTKHTlD/view?usp=sharing
 AI Usage 
+
 
 I used Claude early on to help structure the formatting of this submission.md — organizing sections. 
 
